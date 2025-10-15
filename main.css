@@ -1,0 +1,21 @@
+.link {
+    text-decoration: none;
+    color: rgb(255, 0, 0);
+    border: 1PX solid rgb(255, 3, 3);
+    border-radius: 30px;
+    padding: 5px 4px;
+}
+
+.collapse {
+    display: flex;
+    justify-content: right;
+}
+
+.container {
+    color: rgb(0, 66, 128);
+    text-align: left;
+    background-image: url(img/R.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 40rem;
+}
